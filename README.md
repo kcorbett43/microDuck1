@@ -21,6 +21,17 @@ actuator physics, domain randomization, backlash simulation, and the
 reward-design lessons that made it work
 (see [AGENTS.md](AGENTS.md) for the distilled playbook).
 
+## Straight-walk models
+
+MicroDuck training runs from December 12, 2026, on Hugging Face.
+
+- [Smoke test](https://huggingface.co/kcorb43/microduck-straight-walk-smoke-20261212)
+- [20-minute run](https://huggingface.co/kcorb43/microduck-straight-walk-20min-20261212)
+- [4,096 environments · 20 minutes](https://huggingface.co/kcorb43/microduck-straight-walk-4096-20min-20261212)
+- [8,192 environments · 20 minutes](https://huggingface.co/kcorb43/microduck-straight-walk-8192-20min-20261212)
+- [1,024 environments · 60 minutes](https://huggingface.co/kcorb43/microduck-straight-walk-1024-60min-20261212)
+- [4,096 environments · 60 minutes](https://huggingface.co/kcorb43/microduck-straight-walk-4096-60min-20261212)
+
 ## Quickstart
 
 Requires a CUDA GPU (training runs through MuJoCo Warp) and [uv](https://docs.astral.sh/uv/).
