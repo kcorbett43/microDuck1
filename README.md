@@ -1,4 +1,6 @@
-# Microduck RL
+# microDuck1
+
+Initial duck simulations built on [Microduck RL from Pollen Robotics](https://github.com/pollen-robotics/microduck_rl).
 
 <img width="2215" height="884" alt="image" src="https://github.com/user-attachments/assets/5db7cc83-b3ce-4f7c-83f0-0572a63baed7" />
 
